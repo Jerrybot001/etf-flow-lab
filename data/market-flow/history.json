@@ -1,40 +1,40 @@
 {
-  "lastUpdatedAt": "2026-12-01T10:57:12.965316+08:00",
+  "lastUpdatedAt": "2026-12-02T11:54:43.433615+08:00",
   "displayStage": "market-flow official fetch",
-  "runDate": "2026-12-01",
+  "runDate": "2026-12-02",
   "rule": "首頁可顯示前一可用資料，但必須標示資料日；不可把前一日或舊資料當成今日值。",
   "institutional": {
-    "date": "2026-11-27",
+    "date": "2026-12-01",
     "sourceName": "TWSE 三大法人買賣金額統計表",
-    "sourceUrl": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261127&type=day&response=json",
-    "foreignInvestor": -29628066640,
-    "investmentTrust": 8520616411,
-    "dealer": -195078354,
-    "total": -21302528583,
+    "sourceUrl": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261201&type=day&response=json",
+    "foreignInvestor": 1760685646,
+    "investmentTrust": 24583825888,
+    "dealer": 199731650,
+    "total": 26544243184,
     "rawRows": [
       [
         "自營商(自行買賣)",
-        "8,189,248,944",
-        "6,157,652,299",
-        "2,031,596,645"
+        "10,479,313,266",
+        "11,613,407,073",
+        "-1,134,093,807"
       ],
       [
         "自營商(避險)",
-        "19,499,978,147",
-        "21,726,653,146",
-        "-2,226,674,999"
+        "4,328,355,598",
+        "2,994,530,141",
+        "1,333,825,457"
       ],
       [
         "投信",
-        "35,209,646,059",
-        "26,689,029,648",
-        "8,520,616,411"
+        "60,694,171,070",
+        "36,110,345,182",
+        "24,583,825,888"
       ],
       [
         "外資及陸資(不含外資自營商)",
-        "287,725,324,729",
-        "317,353,391,369",
-        "-29,628,066,640"
+        "397,197,254,090",
+        "395,436,568,444",
+        "1,760,685,646"
       ],
       [
         "外資自營商",
@@ -44,45 +44,45 @@
       ],
       [
         "合計",
-        "350,624,197,879",
-        "371,926,726,462",
-        "-21,302,528,583"
+        "472,699,094,024",
+        "446,154,850,840",
+        "26,544,243,184"
       ]
     ]
   },
   "futures": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "sourceName": "TAIFEX 三大法人期貨未平倉",
-    "sourceUrl": "https://www.taifex.com.tw/cht/3/futContractsDateDown?queryStartDate=2026%2F11%2F30&queryEndDate=2026%2F11%2F30",
+    "sourceUrl": "https://www.taifex.com.tw/cht/3/futContractsDateDown?queryStartDate=2026%2F12%2F01&queryEndDate=2026%2F12%2F01",
     "product": "臺股期貨",
-    "foreignLongOpenInterest": 8387,
-    "foreignShortOpenInterest": 118370,
-    "foreignNetOpenInterest": -109983,
+    "foreignLongOpenInterest": 8143,
+    "foreignShortOpenInterest": 118727,
+    "foreignNetOpenInterest": -110584,
     "rawRow": [
-      "2026/11/30",
+      "2026/12/01",
       "臺股期貨",
       "外資及陸資",
-      "68310",
-      "547601243",
-      "70764",
-      "568322497",
-      "-2454",
-      "-20721254",
-      "8387",
-      "69224365",
-      "118370",
-      "976605494",
-      "-109983",
-      "-907381129"
+      "61910",
+      "514085504",
+      "62478",
+      "518533421",
+      "-568",
+      "-4447917",
+      "8143",
+      "67681148",
+      "118727",
+      "986349408",
+      "-110584",
+      "-918668260"
     ]
   },
   "summary": {
-    "institutionalLabel": "TWSE 三大法人 2026-11-27",
-    "futuresLabel": "TAIFEX 外資期貨 2026-11-30",
-    "foreignInvestorText": "-29,628,066,640",
-    "investmentTrustText": "8,520,616,411",
-    "dealerText": "-195,078,354",
-    "foreignFuturesNetText": "-109,983"
+    "institutionalLabel": "TWSE 三大法人 2026-12-01",
+    "futuresLabel": "TAIFEX 外資期貨 2026-12-01",
+    "foreignInvestorText": "1,760,685,646",
+    "investmentTrustText": "24,583,825,888",
+    "dealerText": "199,731,650",
+    "foreignFuturesNetText": "-110,584"
   },
   "history": [
     {
@@ -8244,6 +8244,87 @@
             "648,799,637,203",
             "595,114,904,574",
             "53,684,732,629"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "futures",
+      "date": "2026-12-01",
+      "data": {
+        "date": "2026-12-01",
+        "sourceName": "TAIFEX 三大法人期貨未平倉",
+        "sourceUrl": "https://www.taifex.com.tw/cht/3/futContractsDateDown?queryStartDate=2026%2F12%2F01&queryEndDate=2026%2F12%2F01",
+        "product": "臺股期貨",
+        "foreignLongOpenInterest": 8143,
+        "foreignShortOpenInterest": 118727,
+        "foreignNetOpenInterest": -110584,
+        "rawRow": [
+          "2026/12/01",
+          "臺股期貨",
+          "外資及陸資",
+          "61910",
+          "514085504",
+          "62478",
+          "518533421",
+          "-568",
+          "-4447917",
+          "8143",
+          "67681148",
+          "118727",
+          "986349408",
+          "-110584",
+          "-918668260"
+        ]
+      }
+    },
+    {
+      "type": "institutional",
+      "date": "2026-12-01",
+      "data": {
+        "date": "2026-12-01",
+        "sourceName": "TWSE 三大法人買賣金額統計表",
+        "sourceUrl": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261201&type=day&response=json",
+        "foreignInvestor": 1760685646,
+        "investmentTrust": 24583825888,
+        "dealer": 199731650,
+        "total": 26544243184,
+        "rawRows": [
+          [
+            "自營商(自行買賣)",
+            "10,479,313,266",
+            "11,613,407,073",
+            "-1,134,093,807"
+          ],
+          [
+            "自營商(避險)",
+            "4,328,355,598",
+            "2,994,530,141",
+            "1,333,825,457"
+          ],
+          [
+            "投信",
+            "60,694,171,070",
+            "36,110,345,182",
+            "24,583,825,888"
+          ],
+          [
+            "外資及陸資(不含外資自營商)",
+            "397,197,254,090",
+            "395,436,568,444",
+            "1,760,685,646"
+          ],
+          [
+            "外資自營商",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "合計",
+            "472,699,094,024",
+            "446,154,850,840",
+            "26,544,243,184"
           ]
         ]
       }
