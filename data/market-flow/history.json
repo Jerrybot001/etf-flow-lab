@@ -1,7 +1,7 @@
 {
-  "lastUpdatedAt": "2026-12-03T23:14:12.629632+08:00",
+  "lastUpdatedAt": "2026-12-04T14:53:22.822589+08:00",
   "displayStage": "market-flow official fetch",
-  "runDate": "2026-12-03",
+  "runDate": "2026-12-04",
   "rule": "首頁可顯示前一可用資料，但必須標示資料日；不可把前一日或舊資料當成今日值。",
   "institutional": {
     "date": "2026-12-03",
@@ -51,38 +51,38 @@
     ]
   },
   "futures": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "sourceName": "TAIFEX 三大法人期貨未平倉",
-    "sourceUrl": "https://www.taifex.com.tw/cht/3/futContractsDateDown?queryStartDate=2026%2F12%2F03&queryEndDate=2026%2F12%2F03",
+    "sourceUrl": "https://www.taifex.com.tw/cht/3/futContractsDateDown?queryStartDate=2026%2F12%2F04&queryEndDate=2026%2F12%2F04",
     "product": "臺股期貨",
-    "foreignLongOpenInterest": 7650,
-    "foreignShortOpenInterest": 114338,
-    "foreignNetOpenInterest": -106688,
+    "foreignLongOpenInterest": 7311,
+    "foreignShortOpenInterest": 110897,
+    "foreignNetOpenInterest": -103586,
     "rawRow": [
-      "2026/12/03",
+      "2026/12/04",
       "臺股期貨",
       "外資及陸資",
-      "55598",
-      "462635701",
-      "55105",
-      "458547977",
-      "493",
-      "4087724",
-      "7650",
-      "64327449",
-      "114338",
-      "961005563",
-      "-106688",
-      "-896678114"
+      "77527",
+      "645881282",
+      "74411",
+      "620475809",
+      "3116",
+      "25405474",
+      "7311",
+      "59518581",
+      "110897",
+      "902371489",
+      "-103586",
+      "-842852908"
     ]
   },
   "summary": {
     "institutionalLabel": "TWSE 三大法人 2026-12-03",
-    "futuresLabel": "TAIFEX 外資期貨 2026-12-03",
+    "futuresLabel": "TAIFEX 外資期貨 2026-12-04",
     "foreignInvestorText": "34,376,843,475",
     "investmentTrustText": "9,232,284,681",
     "dealerText": "7,230,148,792",
-    "foreignFuturesNetText": "-106,688"
+    "foreignFuturesNetText": "-103,586"
   },
   "history": [
     {
@@ -8488,6 +8488,36 @@
             "304,274,130,032",
             "50,839,276,948"
           ]
+        ]
+      }
+    },
+    {
+      "type": "futures",
+      "date": "2026-12-04",
+      "data": {
+        "date": "2026-12-04",
+        "sourceName": "TAIFEX 三大法人期貨未平倉",
+        "sourceUrl": "https://www.taifex.com.tw/cht/3/futContractsDateDown?queryStartDate=2026%2F12%2F04&queryEndDate=2026%2F12%2F04",
+        "product": "臺股期貨",
+        "foreignLongOpenInterest": 7311,
+        "foreignShortOpenInterest": 110897,
+        "foreignNetOpenInterest": -103586,
+        "rawRow": [
+          "2026/12/04",
+          "臺股期貨",
+          "外資及陸資",
+          "77527",
+          "645881282",
+          "74411",
+          "620475809",
+          "3116",
+          "25405474",
+          "7311",
+          "59518581",
+          "110897",
+          "902371489",
+          "-103586",
+          "-842852908"
         ]
       }
     }
