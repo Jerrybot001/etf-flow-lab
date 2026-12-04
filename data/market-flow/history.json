@@ -1,7 +1,7 @@
 {
-  "lastUpdatedAt": "2026-12-04T23:38:20.595431+08:00",
+  "lastUpdatedAt": "2026-12-05T05:05:52.995432+08:00",
   "displayStage": "market-flow official fetch",
-  "runDate": "2026-12-04",
+  "runDate": "2026-12-05",
   "rule": "首頁可顯示前一可用資料，但必須標示資料日；不可把前一日或舊資料當成今日值。",
   "institutional": {
     "date": "2026-12-04",
