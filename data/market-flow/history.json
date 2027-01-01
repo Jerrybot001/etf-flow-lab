@@ -1,5 +1,5 @@
 {
-  "lastUpdatedAt": "2027-01-01T04:04:28.815373+08:00",
+  "lastUpdatedAt": "2027-01-01T23:32:49.696392+08:00",
   "displayStage": "market-flow official fetch",
   "runDate": "2027-01-01",
   "rule": "首頁可顯示前一可用資料，但必須標示資料日；不可把前一日或舊資料當成今日值。",
